@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume | Sandeep Beerlinga</title>
+  <meta name="description" content="View and download the resume of Sandeep Beerlinga — BCA final year student specialising in AI/ML and IoT." />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    @media print {
+      .navbar, .mobile-menu, .footer, #scroll-top,
+      .bg-ambient, #loading-screen, .resume-actions,
+      .page-hero, .resume-info { display: none !important; }
+      .resume-viewer { border: none !important; border-radius: 0 !important; }
+      .resume-viewer iframe { height: 100vh !important; }
+      .page-content { padding-top: 0 !important; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── Injected: loading, bg, navbar ── -->
+
+<div class="page-content">
+
+  <!-- ══════════════ PAGE HERO ══════════════ -->
+  <div class="page-hero" aria-labelledby="resume-page-heading">
+    <div class="container">
+      <p class="section-label" style="justify-content:center;">My Document</p>
+      <h1 class="section-title" id="resume-page-heading">Resume</h1>
+      <p style="color:var(--muted);max-width:460px;margin:0.75rem auto 0;font-size:0.975rem;">
+        View my resume below, download it as a PDF, or print a clean copy.
+      </p>
+      <div class="page-hero-line" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- ══════════════ RESUME ══════════════ -->
+  <section class="section" style="padding-top:2rem;" aria-label="Resume">
+    <div class="container">
+
+      <!-- Action buttons -->
+      <div class="resume-actions reveal" role="group" aria-label="Resume actions">
+        <a href="assets/resume.pdf" download="Sandeep_Beerlinga_Resume.pdf" class="btn btn-primary">
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download PDF
+        </a>
+        <button onclick="window.print()" class="btn btn-outline">
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6,9 6,2 18,2 18,9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          Print
+        </button>
+        <a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15,3 21,3 21,9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          Open in New Tab
+        </a>
+      </div>
+
+      <!-- Embedded viewer -->
+      <div class="resume-viewer reveal rd1" role="document" aria-label="Resume preview">
+        <iframe
+          src="assets/resume.pdf"
+          title="Sandeep Beerlinga Resume PDF"
+          aria-label="Resume PDF preview"
+          loading="lazy"
+        ></iframe>
+      </div>
+
+      <!-- Fallback message -->
+      <div class="reveal rd2" style="margin-top:1.25rem;text-align:center;">
+        <p style="font-size:0.82rem;color:var(--muted);">
+          Can't see the preview?
+          <a href="assets/resume.pdf" download="Sandeep_Beerlinga_Resume.pdf"
+             style="color:var(--primary);font-weight:600;">Click here to download directly</a>.
+        </p>
+      </div>
+
+      <!-- Resume summary highlights -->
+      <div class="reveal" style="margin-top:3rem;">
+        <p class="section-label">At a Glance</p>
+        <h2 class="section-title" style="margin-bottom:1.75rem;">Resume Highlights</h2>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;">
+          <div class="card" style="padding:1.5rem;">
+            <div style="font-size:1.5rem;margin-bottom:0.6rem;" aria-hidden="true">🎓</div>
+            <div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);margin-bottom:0.3rem;">Education</div>
+            <div style="font-size:0.9rem;font-weight:700;">BCA — Final Year</div>
+            <div style="font-size:0.78rem;color:var(--muted);">Govt First Grade College, Tiptur</div>
+          </div>
+          <div class="card" style="padding:1.5rem;">
+            <div style="font-size:1.5rem;margin-bottom:0.6rem;" aria-hidden="true">💼</div>
+            <div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);margin-bottom:0.3rem;">Experience</div>
+            <div style="font-size:0.9rem;font-weight:700;">AI/ML Trainee</div>
+            <div style="font-size:0.78rem;color:var(--muted);">AIkshetra-Tech Solutions Pvt. Ltd.</div>
+          </div>
+          <div class="card" style="padding:1.5rem;">
+            <div style="font-size:1.5rem;margin-bottom:0.6rem;" aria-hidden="true">🔨</div>
+            <div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);margin-bottom:0.3rem;">Top Skill</div>
+            <div style="font-size:0.9rem;font-weight:700;">Python + ML</div>
+            <div style="font-size:0.78rem;color:var(--muted);">NumPy, Pandas, Scikit-learn</div>
+          </div>
+          <div class="card" style="padding:1.5rem;">
+            <div style="font-size:1.5rem;margin-bottom:0.6rem;" aria-hidden="true">📜</div>
+            <div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);margin-bottom:0.3rem;">Certifications</div>
+            <div style="font-size:0.9rem;font-weight:700;">3 Certifications</div>
+            <div style="font-size:0.78rem;color:var(--muted);">Computer Basics, Python, Java</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+<!-- ── Injected: footer, scroll-top ── -->
+
+<script src="js/components.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

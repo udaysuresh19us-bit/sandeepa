@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Sandeep Beerlinga</title>
+  <meta name="description" content="Projects built by Sandeep Beerlinga — Smart Biometric Seat Identification System using Arduino and IoT." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ── Injected: loading, bg, navbar ── -->
+
+<div class="page-content">
+
+  <!-- ══════════════ PAGE HERO ══════════════ -->
+  <div class="page-hero" aria-labelledby="projects-page-heading">
+    <div class="container">
+      <p class="section-label" style="justify-content:center;">Portfolio</p>
+      <h1 class="section-title" id="projects-page-heading">My Projects</h1>
+      <p style="color:var(--muted);max-width:480px;margin:0.75rem auto 0;font-size:0.975rem;">
+        Real-world projects built with purpose — from embedded hardware to intelligent systems.
+      </p>
+      <div class="page-hero-line" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- ══════════════ PROJECTS ══════════════ -->
+  <section class="section" style="padding-top:2rem;" aria-label="Projects">
+    <div class="container">
+
+      <!-- Filter bar -->
+      <div class="filter-row" role="group" aria-label="Filter projects by category">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+        <button class="filter-btn" data-filter="iot" aria-pressed="false">IoT</button>
+        <button class="filter-btn" data-filter="ai" aria-pressed="false">AI / ML</button>
+      </div>
+
+      <!-- Project cards -->
+      <div class="projects-grid" id="projects-grid">
+
+        <!-- ── Project 1: Smart Biometric Seat Identification System ── -->
+        <article class="proj-card reveal rd1" data-cat="iot">
+          <div class="proj-head">
+            <div class="proj-icon" aria-hidden="true">🔐</div>
+            <div class="proj-links">
+              <a href="https://github.com/beerlinga" target="_blank" rel="noopener noreferrer"
+                 class="proj-link" aria-label="View source on GitHub" title="GitHub">
+                <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.303 3.438 9.8 8.207 11.387.6.113.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.562 21.8 24 17.303 24 12 24 5.373 18.627 0 12 0z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <h2 class="proj-title">Smart Biometric Seat Identification System</h2>
+          <div class="proj-period">IoT + Arduino &nbsp;·&nbsp; 2024 – 2025</div>
+
+          <div class="proj-desc">
+            <ul>
+              <li>Built a fingerprint-based seat detection system using Arduino UNO and R307 optical sensor</li>
+              <li>LED indicators mapped to each seat via Arduino EEPROM — no external database needed</li>
+              <li>Enrollment + verification phases implemented with Adafruit_Fingerprint library</li>
+            </ul>
+          </div>
+
+          <div class="proj-tech">
+            <span class="tag tag-primary">Arduino</span>
+            <span class="tag tag-primary">C++</span>
+            <span class="tag tag-neutral">SoftwareSerial</span>
+            <span class="tag tag-neutral">EEPROM</span>
+            <span class="tag tag-neutral">Active Buzzer</span>
+            <span class="tag tag-secondary">R307 Sensor</span>
+          </div>
+        </article>
+
+        <!-- ── Empty state for AI filter (shown when no AI cards exist) ── -->
+        <div id="no-results" style="display:none;grid-column:1/-1;text-align:center;padding:3rem;" aria-live="polite">
+          <div style="font-size:3rem;margin-bottom:1rem;" aria-hidden="true">🔭</div>
+          <p style="color:var(--muted);font-size:0.95rem;">No projects in this category yet. Check back soon!</p>
+        </div>
+
+      </div>
+
+      <!-- Coming soon note -->
+      <div class="reveal" style="margin-top:3rem;text-align:center;padding:2.5rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);border-style:dashed;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;" aria-hidden="true">🚀</div>
+        <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.5rem;">More Projects Coming Soon</h3>
+        <p style="font-size:0.875rem;color:var(--muted);">Currently undergoing training at AIkshetra-Tech Solutions. Stay tuned for more AI/ML projects.</p>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+<!-- ── Injected: footer, scroll-top ── -->
+
+<script src="js/components.js"></script>
+<script src="js/main.js"></script>
+<script>
+  // Handle AI filter empty state
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const filter   = btn.dataset.filter;
+      const cards    = document.querySelectorAll('.proj-card');
+      const noRes    = document.getElementById('no-results');
+      let visible = 0;
+      cards.forEach(c => {
+        if (filter === 'all' || c.dataset.cat === filter) visible++;
+      });
+      if (noRes) noRes.style.display = visible === 0 ? 'block' : 'none';
+      // Update aria-pressed
+      document.querySelectorAll('.filter-btn').forEach(b => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+    });
+  });
+</script>
+</body>
+</html>
